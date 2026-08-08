@@ -34,7 +34,7 @@ A full-featured electronics store with its own admin panel - catalog, cart, chec
 ## Running Locally
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/truster777/e-commerce-admin.git
 cd e-commerce-admin
 npm install
 
