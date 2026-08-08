@@ -1,5 +1,8 @@
+export const dynamic = "force-dynamic";
 import { prisma } from "../../../lib/prisma";
 import { OrderStatusSelect } from "./order-status-select";
+
+
 
 export default async function AdminOrdersPage() {
     const orders = await prisma.order.findMany({
