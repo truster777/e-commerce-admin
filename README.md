@@ -1,5 +1,7 @@
 # Node - E-commerce Platform with Custom Admin Panel
 
+**Live demo:** https://e-commerce-admin-xi-livid.vercel.app
+
 A full-featured electronics store with its own admin panel - catalog, cart, checkout, authentication, and an admin dashboard for managing products, categories, and orders.
 
 ## Tech Stack
