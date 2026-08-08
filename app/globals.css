@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  --color-bg: #fafafa;
+  --color-ink: #111111;
+  --color-ink-soft: #666666;
+  --color-accent: #2f5cff;
+  --color-line: #e5e5e5;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+}
